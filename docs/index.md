@@ -19,7 +19,6 @@ title: 主页
       <a href="技术/">技术</a>
       <a href="阅读/">阅读</a>
       <a href="记忆碎片/">记忆碎片</a>
-      <a href="野犬手记/">野犬手记</a>
     </nav>
   </div>
   <a class="hero-feature" href="阅读/连续剧/东京爱情故事/">
