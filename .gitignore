@@ -2,9 +2,9 @@
 # Obsidian 相关配置忽略
 # =========================
 # 忽略工作区状态（这些文件记录了你打开了哪些标签页、面板位置，每次点击都会变）
-.obsidian/workspace
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
+**/.obsidian/workspace
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
 
 # 忽略 Obsidian 的本地回收站
 .trash/
@@ -12,8 +12,11 @@
 # =========================
 # MkDocs 相关文件忽略
 # =========================
-# 忽略本地预览和编译时生成的静态网页文件夹（由于我们用 gh-deploy 推送，无需将本地生成的站点文件传到 main 分支）
+# 忽略本地预览和编译时生成的静态网页文件夹（site/ 由 GitHub Actions 或本地 gh-deploy 构建，不提交到 main）
 site/
+
+# 忽略本地 Python 虚拟环境
+.venv/
 
 # =========================
 # 系统及环境缓存忽略

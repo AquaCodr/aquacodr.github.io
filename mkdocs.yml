@@ -66,19 +66,27 @@ extra:
       link: mailto:214977067@qq.com
       name: 联系我
 
-# 引入 MathJax 引擎
+# 引入 MathJax 引擎（BootCDN 国内访问更稳）
 extra_javascript:
   - js/mathjax-config.js  
-  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+  - https://cdn.bootcdn.net/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.js
 
 # 新增：引入自定义 CSS 特效
 extra_css:
   - stylesheets/custom.css
 
+# 内部使用手册不进入站点构建
+exclude_docs: |
+  网站上传信息步骤.md
+
+# 自定义 hooks：Obsidian 链接转换；图片按引用过滤 + 懒加载
+hooks:
+  - hooks/obsidian.py
+  - hooks/assets.py
+
 # 插件配置
 plugins:
   - search
-  - roamlinks
   - callouts
   - awesome-pages:
       collapse_single_pages: true

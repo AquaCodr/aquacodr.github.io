@@ -31,15 +31,15 @@ title: 主页
 
 <div class="gallery">
   <div class="gallery-item">
-    <img src="images/gallery/asa.png" alt="深夜提灯，仙人掌上的花" loading="lazy">
+    <img src="images/gallery/asa.webp" alt="深夜提灯，仙人掌上的花" loading="lazy">
   </div>
   <div class="gallery-item">
-    <img src="images/gallery/erii.png" alt="黄昏露台上的少女" loading="lazy">
+    <img src="images/gallery/erii.webp" alt="黄昏露台上的少女" loading="lazy">
   </div>
   <div class="gallery-item">
     <img src="images/gallery/makio.webp" alt="戴耳机的安静少年" loading="lazy">
   </div>
   <div class="gallery-item">
-    <img src="images/gallery/none.jpg" alt="合十祈愿的少年" loading="lazy">
+    <img src="images/gallery/none.webp" alt="合十祈愿的少年" loading="lazy">
   </div>
 </div>
