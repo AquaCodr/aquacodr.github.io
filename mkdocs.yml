@@ -42,6 +42,7 @@ theme:
     - header.autohide
     - navigation.tracking
     - navigation.tabs
+    - navigation.indexes      # 栏目 index.md 作为栏目首页，不单独出现在导航中
     - navigation.path        # 面包屑导航
     - navigation.top
     - navigation.footer
