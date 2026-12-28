@@ -90,7 +90,7 @@ plugins:
   - search
   - callouts
   - awesome-pages:
-      collapse_single_pages: true
+      collapse_single_pages: false
   - git-revision-date-localized:
       enabled: true
       type: date
